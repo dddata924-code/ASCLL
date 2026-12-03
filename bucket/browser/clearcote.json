@@ -11,7 +11,7 @@
     },
     "checkver": {
         "url": "https://api.github.com/repos/clearcotelabs/clearcote-browser/releases/latest",
-        "regex": '"tag_name":\\s*"v([\\d.]+-pre\\.\\d+)"',
+        "regex": "\"tag_name\":\\s*\"v([\\d.]+-pre\\.\\d+)\"",
         "chromium": "clearcote-([\\d.]+)-windows-x64\\.zip"
     },
     "autoupdate": {
