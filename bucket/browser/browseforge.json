@@ -10,6 +10,7 @@
             "hash": "92d0ddb1c13dab155f9e9d3218f4e626ed568b88beec1a31606f941ff465e557"
         }
     },
+    "extract_dir": "BrowseForge-lite",
     "bin": "BrowseForge.exe",
     "checkver": {
         "github": "https://github.com/nczz/BrowseForge"

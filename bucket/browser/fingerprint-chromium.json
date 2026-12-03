@@ -10,6 +10,7 @@
             "hash": "4d549c326e51ebbabf562fd365eb5380d9d4a81200da2c60f075c688d9a77e03"
         }
     },
+    "extract_dir": "ungoogled-chromium_$version-1.1_windows_x64",
     "bin": [
         [
             "chrome.exe",
