@@ -1,0 +1,35 @@
+{
+    "version": "150.0.7871.186",
+    "description": "Fingerprint Chromium - 基于 Ungoogled Chromium 的指纹浏览器（--fingerprint 种子复现指纹、可伪装 platform/brand；注意 150.x 存在 Canvas 崩溃 Issue）",
+    "homepage": "https://github.com/adryfish/fingerprint-chromium",
+    "license": "BSD-3-Clause",
+    "notes": "启动示例：chrome.exe --fingerprint=2023 --fingerprint-platform=macos --fingerprint-platform-version=\"15.2.0\" --user-data-dir=<目录>",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/150.0.7871.186/ungoogled-chromium_150.0.7871.186-1.1_windows_x64.zip",
+            "hash": "4d549c326e51ebbabf562fd365eb5380d9d4a81200da2c60f075c688d9a77e03"
+        }
+    },
+    "bin": [
+        [
+            "chrome.exe",
+            "fingerprint-chromium"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "chrome.exe",
+            "Fingerprint Chromium"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/adryfish/fingerprint-chromium"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/adryfish/fingerprint-chromium/releases/download/$version/ungoogled-chromium_$version-1.1_windows_x64.zip"
+            }
+        }
+    }
+}

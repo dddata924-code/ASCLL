@@ -1,0 +1,24 @@
+{
+    "version": "0.5.1",
+    "description": "Apostate - 可验证构建的 Chromium 反检测浏览器 CLI（153 个 C++ 补丁在源头修改、无 JS 注入，persona 可伪装 Win/mac/Linux，GPL-3.0）",
+    "homepage": "https://github.com/heretic-tech/apostate",
+    "license": "GPL-3.0",
+    "notes": "用法：apostate run -- --fingerprint=42 --fingerprint-platform=windows；也可配合 Playwright/Puppeteer 直驱。",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/heretic-tech/apostate/releases/download/v0.5.1/apostate-155.0.8059.31-windows-x64.zip",
+            "hash": "8e55e44fb7f58619461e1d42a947446dcc08a2b46493c420c8e62ae27ab9c7e5"
+        }
+    },
+    "bin": "apostate.exe",
+    "checkver": {
+        "github": "https://github.com/heretic-tech/apostate"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/heretic-tech/apostate/releases/download/v$version/apostate-$matchChromium-windows-x64.zip"
+            }
+        }
+    }
+}

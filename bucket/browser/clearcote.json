@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0-pre.25",
+    "description": "Clearcote Browser - 基于 Ungoogled Chromium 的可验证构建反检测浏览器（Playwright/CDP 直驱，种子复现指纹，BSD-3-Clause 开放构建）",
+    "homepage": "https://github.com/clearcotelabs/clearcote-browser",
+    "license": "BSD-3-Clause",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/clearcotelabs/clearcote-browser/releases/download/v0.1.0-pre.25/clearcote-151.0.7922.108-windows-x64.zip",
+            "hash": "a3e3455c4c2da6187c9224563d99651a0cfd1a2bac5f70c2f9a19366c4c541cd"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/clearcotelabs/clearcote-browser"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/clearcotelabs/clearcote-browser/releases/download/v$version/clearcote-$matchChromium-windows-x64.zip"
+            }
+        }
+    }
+}

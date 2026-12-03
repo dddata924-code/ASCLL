@@ -1,0 +1,26 @@
+{
+    "version": "4.48.20",
+    "description": "GoLogin (Orbita) - 商业指纹浏览器（Gmail 官方专项指引，Orbita 内核，免费版 3 配置；官方 Windows stub 直链稳定但无公开版本 API，更新靠 Excavator 手动 bump 或官网）",
+    "homepage": "https://gologin.com",
+    "license": "Proprietary",
+    "notes": [
+        "安装器为官方 NSIS stub：运行后自动从 CDN 拉取完整包。",
+        "官网页面不含版本号且无公开版本 API，未启用 autoupdate；版本号取自安装器内嵌 ProductVersion（当前 4.48.20），需手动 bump。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://dl.gologin.com/gologin.exe",
+            "hash": "4100b184be7badba2a59e8bce1f28de2aa06ee8887b0d34d9d2572ffd6e213d7"
+        }
+    },
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir\\$fname\" \"$dir\" -Removal",
+            "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Recurse -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "checkver": {
+        "url": "https://gologin.com/download/",
+        "regex": "gologin\\.exe"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "version": "159.0-beta.43",
+    "description": "Camoufox - Firefox 源码级反检测浏览器（Playwright 直驱，launch_persistent_context + user_data_dir 隔离；无 GUI 面板，脚本/服务器部署首选）",
+    "homepage": "https://github.com/daijro/camoufox",
+    "license": "MPL-2.0",
+    "notes": "Firefox 定制内核，解压后直接运行 camoufox.exe；配合 Python 包 camoufox 使用（pip install camoufox[geoip]）。",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/daijro/camoufox/releases/download/v159.0-beta.43/camoufox-159.0-beta.43-win.x86_64.zip",
+            "hash": "e9bba4a1057dec1ecb84c40d860529b67ecd18a70a3ad47ad4055522f3b092b4"
+        }
+    },
+    "bin": "camoufox.exe",
+    "shortcuts": [
+        [
+            "camoufox.exe",
+            "Camoufox"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/daijro/camoufox/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v([\\d.]+-beta\\.\\d+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/daijro/camoufox/releases/download/v$version/camoufox-$version-win.x86_64.zip"
+            }
+        }
+    }
+}

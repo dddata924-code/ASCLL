@@ -1,0 +1,28 @@
+{
+    "version": "2.4.0",
+    "description": "VirtualBrowser - 指纹浏览器（标准 Chromium 定制，多环境隔离，中文文档，兼容 Playwright；社区对其开源性有争议）",
+    "homepage": "https://github.com/Virtual-Browser/VirtualBrowser",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Virtual-Browser/VirtualBrowser/releases/download/2.4.0/VirtualBrowser.Setup.2.4.0.exe",
+            "hash": "410653334656c875e0771768f32990dd9af6ab6ac04a5b981ab1f69cfe31d8c1"
+        }
+    },
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir\\$fname\" \"$dir\" -Removal",
+            "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Recurse -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "checkver": {
+        "github": "https://github.com/Virtual-Browser/VirtualBrowser"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Virtual-Browser/VirtualBrowser/releases/download/$version/VirtualBrowser.Setup.$version.exe"
+            }
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "version": "2.1.6",
+    "description": "ShardBrowser Launcher - 指纹浏览器（复现 Chrome x-client-data 校验头、QUIC/HTTP3 over SOCKS5 UDP、220 设备指纹库 + Team Server 自托管同步）",
+    "homepage": "https://github.com/ProxyShard/ShardBrowser",
+    "license": "Proprietary",
+    "notes": [
+        "Windows 构建未签名，首次启动 SmartScreen 可能提示，选「仍要运行」即可。",
+        "首次启动会从官方 CDN 下载 patched Chromium 引擎（约 200MB）与指纹库。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ProxyShard/ShardBrowser/releases/download/v2.1.6/ShardBrowser.Launcher_2.1.6_x64_en-US.msi",
+            "hash": "7790f1658429117214cb822b6beada3ca8a3c75d311b99cefcb6864c764ebdc4"
+        }
+    },
+    "extract_dir": "ShardBrowser Launcher",
+    "shortcuts": [
+        [
+            "ShardBrowser Launcher.exe",
+            "ShardBrowser Launcher"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/ProxyShard/ShardBrowser"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ProxyShard/ShardBrowser/releases/download/v$version/ShardBrowser.Launcher_$version_x64_en-US.msi"
+            }
+        }
+    }
+}

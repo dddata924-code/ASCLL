@@ -1,0 +1,31 @@
+{
+    "version": "158.0.8127.88",
+    "description": "BotBrowser - 自动化反检测 Chromium 内核（--bot-profile 注入设备画像，对抗 Cloudflare/Akamai/DataDome；内核闭源，v150+ profile 需订阅，慎用于账号养号）",
+    "homepage": "https://github.com/botswin/BotBrowser",
+    "license": "Proprietary",
+    "notes": "用法：chrome.exe --bot-profile=\"<profile.enc 绝对路径>\" --user-data-dir=\"<目录>\"；profile 文件需从官方获取（v150+ 订阅制）。",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/botswin/BotBrowser/releases/download/158.0.8127.88/botbrowser_20261130_158.0.8127.88_win_x64.7z",
+            "hash": "f5967161fdc54fa81b6dce34ba6b51866bedb38c89b125f02330a58676dffc48"
+        }
+    },
+    "bin": [
+        [
+            "chrome.exe",
+            "botbrowser"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/botswin/BotBrowser/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/botswin/BotBrowser/releases/download/$version/botbrowser_$matchDate_$version_win_x64.7z"
+            }
+        }
+    }
+}

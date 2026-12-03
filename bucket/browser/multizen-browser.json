@@ -1,0 +1,33 @@
+{
+    "version": "0.4.2",
+    "description": "MultiZen Browser - 桌面指纹浏览器（双引擎按 Profile 选择 CloakBrowser/Camoufox，代理出口自动对齐时区/语言，MCP server）",
+    "homepage": "https://github.com/multizenteam/multizen-browser",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/multizenteam/multizen-browser/releases/download/v0.4.2/MultiZen-win-x64.exe",
+            "hash": "a3a82cbb17fd962169314e3fdbff7f5c8af6ee0e3ed900a3fdd142e32555024b"
+        }
+    },
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir\\$fname\" \"$dir\" -Removal",
+            "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Recurse -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "checkver": {
+        "url": "https://github.com/multizenteam/multizen-browser/releases/download/v0.4.2/latest.yml",
+        "regex": "version:\\s*([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/multizenteam/multizen-browser/releases/download/v$version/MultiZen-win-x64.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/latest.yml",
+            "find": "sha512:\\s*(.+)"
+        }
+    }
+}

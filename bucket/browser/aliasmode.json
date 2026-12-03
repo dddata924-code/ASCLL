@@ -1,0 +1,34 @@
+{
+    "version": "0.1.0-beta.77",
+    "description": "AliasMode - 指纹浏览器（唯一专项修复 Google 会话保持：处理 Chromium 155 浏览器级登录绑定 TPM 问题，GUI Profile 管理 + Local API/MCP，双引擎）",
+    "homepage": "https://github.com/aliasmode/aliasmode",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/aliasmode/aliasmode/releases/download/v0.1.0-beta.77/AliasMode_0.1.0-beta.77_x64-setup.exe",
+            "hash": "9b9a245edce8ea86c958dfd48d698eb2e9862abbba1c4b235e3045d1c26ff8af"
+        }
+    },
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir\\$fname\" \"$dir\" -Removal",
+            "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Recurse -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "checkver": {
+        "url": "https://api.github.com/repos/aliasmode/aliasmode/releases",
+        "regex": "AliasMode_([\\d.]+-beta\\.\\d+)_x64-setup\\.exe",
+        "reverse": true
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/aliasmode/aliasmode/releases/download/v$version/AliasMode_$version_x64-setup.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt",
+            "find": "^$sha256\\s+AliasMode_$version_x64-setup\\.exe"
+        }
+    }
+}

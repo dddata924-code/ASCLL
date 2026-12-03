@@ -1,0 +1,28 @@
+{
+    "version": "1.0.31",
+    "description": "OpenBrowser - 开源指纹浏览器（GUI 多 Profile 管理与分组批量启停、RPA 窗口同步、WebDAV/GitHub 备份；内核外置，Windows 包已含内核）",
+    "homepage": "https://github.com/sheying2013/OpenBrowser",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sheying2013/OpenBrowser/releases/download/v1.0.31/OpenBrowser-Windows-x86_64-with-kernel-setup.exe",
+            "hash": "8496ff4ba21c789a36e131b10e684cdd4899b1e1afeffa249bad5a852b783804"
+        }
+    },
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir\\$fname\" \"$dir\" -Removal",
+            "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Recurse -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "checkver": {
+        "github": "https://github.com/sheying2013/OpenBrowser"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sheying2013/OpenBrowser/releases/download/v$version/OpenBrowser-Windows-x86_64-with-kernel-setup.exe"
+            }
+        }
+    }
+}

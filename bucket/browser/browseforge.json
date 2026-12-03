@@ -1,0 +1,24 @@
+{
+    "version": "2.1.20",
+    "description": "BrowseForge - 团队自托管指纹浏览器平台（Web 面板 + REST API + MCP + YAML 工作流，Profile 存储/备份，官方 Docker 为 GHCR 镜像）",
+    "homepage": "https://github.com/nczz/BrowseForge",
+    "license": "Proprietary",
+    "notes": "lite 包为命令行服务形态，解压后运行 BrowseForge.exe 启动 Web 面板；浏览器内核通过 browsers install 命令下载。",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nczz/BrowseForge/releases/download/v2.1.20/BrowseForge-v2.1.20-lite-windows-x64.zip",
+            "hash": "92d0ddb1c13dab155f9e9d3218f4e626ed568b88beec1a31606f941ff465e557"
+        }
+    },
+    "bin": "BrowseForge.exe",
+    "checkver": {
+        "github": "https://github.com/nczz/BrowseForge"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/nczz/BrowseForge/releases/download/v$version/BrowseForge-v$version-lite-windows-x64.zip"
+            }
+        }
+    }
+}
