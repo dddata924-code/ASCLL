@@ -13,10 +13,9 @@
             "hash": "7790f1658429117214cb822b6beada3ca8a3c75d311b99cefcb6864c764ebdc4"
         }
     },
-    "extract_dir": "ShardBrowser Launcher",
     "shortcuts": [
         [
-            "ShardBrowser Launcher.exe",
+            "shardbrowser-launcher.exe",
             "ShardBrowser Launcher"
         ]
     ],
