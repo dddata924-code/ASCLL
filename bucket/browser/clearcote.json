@@ -10,13 +10,19 @@
         }
     },
     "checkver": {
-        "github": "https://github.com/clearcotelabs/clearcote-browser"
+        "url": "https://api.github.com/repos/clearcotelabs/clearcote-browser/releases/latest",
+        "regex": '"tag_name":\\s*"v([\\d.]+-pre\\.\\d+)"',
+        "chromium": "clearcote-([\\d.]+)-windows-x64\\.zip"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
                 "url": "https://github.com/clearcotelabs/clearcote-browser/releases/download/v$version/clearcote-$matchChromium-windows-x64.zip"
             }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt",
+            "find": "^$sha256\\s+clearcote-$matchChromium-windows-x64\\.zip"
         }
     }
 }

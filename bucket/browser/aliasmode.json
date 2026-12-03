@@ -16,9 +16,8 @@
         ]
     },
     "checkver": {
-        "url": "https://api.github.com/repos/aliasmode/aliasmode/releases",
-        "regex": "AliasMode_([\\d.]+-beta\\.\\d+)_x64-setup\\.exe",
-        "reverse": true
+        "url": "https://api.github.com/repos/aliasmode/aliasmode/releases?per_page=5",
+        "regex": '"tag_name":\\s*"v([\\d.]+-beta\\.\\d+)"'
     },
     "autoupdate": {
         "architecture": {
