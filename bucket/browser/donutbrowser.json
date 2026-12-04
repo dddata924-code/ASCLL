@@ -1,12 +1,12 @@
 {
-    "version": "0.36.0",
+    "version": "0.37.0",
     "description": "Donut Browser - 桌面指纹浏览器管理器（基于 Wayfern 定制 Chromium，支持导入 Chrome/Edge/Brave 登录态，本地 REST API + MCP）",
     "homepage": "https://github.com/donutbrowser/donutbrowser",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/donutbrowser/donutbrowser/releases/download/v0.36.0/Donut_0.36.0_x64-setup.exe",
-            "hash": "f5a8f769864018d590bb836e782517c928c7fdf6ee89ab33f7833b8332963cf5"
+            "url": "https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_x64-setup.exe",
+            "hash": "0a4f375907014cf2671d4b128953a6dee28c9dcf99f375bfba21ac76f5cf01a9"
         }
     },
     "installer": {
