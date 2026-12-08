@@ -1,12 +1,12 @@
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "description": "Camoufox Profile Manager - Camoufox 的 GUI 管理器（指纹首次启动钉住 312 个真实设备库保证长期一致，含 Chrome App-Bound cookie 解密迁移）",
     "homepage": "https://github.com/polyackiy/camoufox-profile-manager",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/polyackiy/camoufox-profile-manager/releases/download/v0.7.0/camoufox-pm-windows-x86_64-setup.exe",
-            "hash": "4404edb5b61485408192f1fac33fbf6624a320b31d563c0a35e61cc1492a8f5d"
+            "url": "https://github.com/polyackiy/camoufox-profile-manager/releases/download/v0.7.1/camoufox-pm-windows-x86_64-setup.exe",
+            "hash": "c320b1f6f3132fecd036c3ce2e16daaece276b11d45f61ef52f2ed20df9d67e8"
         }
     },
     "installer": {
