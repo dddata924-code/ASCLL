@@ -1,5 +1,5 @@
 {
-    "version": "2.1.8",
+    "version": "2.1.9",
     "description": "ShardBrowser Launcher - 指纹浏览器（复现 Chrome x-client-data 校验头、QUIC/HTTP3 over SOCKS5 UDP、220 设备指纹库 + Team Server 自托管同步）",
     "homepage": "https://github.com/ProxyShard/ShardBrowser",
     "license": "Proprietary",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ProxyShard/ShardBrowser/releases/download/v2.1.8/ShardBrowser.Launcher_2.1.8_x64_en-US.msi",
-            "hash": "495e9ba4df3c7838ed398e59f631bc34d1570b2a61e9467ab84c0cc1b262fa51"
+            "url": "https://github.com/ProxyShard/ShardBrowser/releases/download/v2.1.9/ShardBrowser.Launcher_2.1.9_x64_en-US.msi",
+            "hash": "13e482a391009d597e60ce7e3c01bf3fd4f328e6eb7d95c1d7cf4e3cddbff9ea"
         }
     },
     "shortcuts": [
