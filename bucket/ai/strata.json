@@ -1,0 +1,42 @@
+{
+    "version": "0.2.29",
+    "description": "Local AI desktop app with on-device models, chat, coding agents, and an OpenAI-compatible API.",
+    "homepage": "https://github.com/Niko1221/Strata",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.29/Strata-0.2.29-windows-x64-setup.exe#/dl.7z",
+            "hash": "ee51b93df5ef0d445b1226ab2429ac0eabbe085385381bc356b684cd36c72d29"
+        }
+    },
+    "pre_install": [
+        "foreach ($name in @('$PLUGINSDIR', 'uninstall.exe')) {",
+        "    $path = Join-Path $dir $name",
+        "    if (Test-Path -LiteralPath $path) { Remove-Item -LiteralPath $path -Recurse -Force }",
+        "}"
+    ],
+    "bin": "strata-desktop.exe",
+    "shortcuts": [
+        [
+            "strata-desktop.exe",
+            "Strata"
+        ]
+    ],
+    "notes": [
+        "Requires Microsoft Edge WebView2 Runtime. Node.js is bundled; no separate Node.js installation is needed.",
+        "Strata downloads its engine and model components on first use; these downloads are separate from the desktop package.",
+        "User data stays in %USERPROFILE%\\.strata and components in %LOCALAPPDATA%\\Strata\\components, outside the Scoop installation directory.",
+        "Update the desktop app with Scoop rather than its in-app desktop updater."
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Niko1221/Strata/releases/download/v$version/Strata-$version-windows-x64-setup.exe#/dl.7z",
+                "hash": {
+                    "mode": "github"
+                }
+            }
+        }
+    }
+}

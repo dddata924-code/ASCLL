@@ -14,7 +14,7 @@ scoop bucket add scoop https://github.com/dddata924-code/ASCLL
 
 | 分类 | 目录 | 内容 |
 |---|---|---|
-| AI 工具 | `bucket/ai/` | magpie-ai、astrbot-desktop |
+| AI 工具 | `bucket/ai/` | magpie-ai、astrbot-desktop、strata |
 | 游戏工具 | `bucket/game/` | Steam 挂卡、战地6 匹配区域锁定、UsbEAm 游戏下载助手/启动器 |
 | 网络加速 | `bucket/network/` | Steamcommunity 302、UsbEAm Hosts Editor |
 | 工具 | `bucket/tools/` | FlyEnv、UsbEAm Download Manager、z-switch、zcode-switch |
@@ -27,6 +27,7 @@ scoop bucket add scoop https://github.com/dddata924-code/ASCLL
 |---|---|---|---|
 | `astrbot-desktop` | 4.29.4 | x64 + arm64 | AstrBot 桌面版 —— 本地一键运行的聊天机器人框架，含 ChatUI 与插件生态（跟踪 AstrBotDevs/AstrBot-desktop） |
 | `magpie-ai` | 0.1.3403 | x64 + arm64 | Magpie —— 面向 AI 编码代理的统一模型/供应商/网关管理器（跟踪 yetone/magpie 最新发布） |
+| `strata` | 0.2.29 | x64 | Strata —— 本地 AI 桌面应用，支持本机模型、聊天、编码代理与 OpenAI 兼容 API（跟踪 Niko1221/Strata） |
 
 ### 游戏工具
 
@@ -69,6 +70,7 @@ scoop uninstall scoop/<app>          # 卸载
 - **分类目录**：Scoop 的 `search`/`info`/`install` 会递归扫描 bucket 目录，所以子目录分类不影响任何命令，`scoop install scoop/magpie-ai` 照常工作。
 - **magpie-ai**：跟踪 [yetone/magpie](https://github.com/yetone/magpie) 的**最新发布**（latest channel），不是 stable 通道；清单带 `checkver`（github）+ `autoupdate`（hash 取自 `$baseurl/SHA256SUMS`）。首次安装会写入 `data/settings.json` 关闭应用内自动更新（避免与 Scoop 更新冲突），数据目录持久化到 `persist/data`。
 - **astrbot-desktop**：装的是桌面版（`AstrBotDevs/AstrBot-desktop`），不是服务端框架本体（`AstrBotDevs/AstrBot`，那个只有 Docker/pip 和 dashboard 产物，没有 Windows 二进制）。用的是官方 `*_windows_{amd64,arm64}_portable.zip`（绿色版），不是 setup 安装器；安装时会自动去掉压缩包里的顶层目录，快捷方式指向 `AstrBot.exe`。运行时数据（配置、插件、日志）在 `%USERPROFILE%\.astrbot`，不随 Scoop 升级/卸载变动；便携版禁用了应用内自动更新，更新请用 `scoop update astrbot-desktop`。需要 Microsoft Edge WebView2 Runtime（Win10/11 一般已自带）。清单带 `checkver`（github）+ `autoupdate`（hash 取自 GitHub release 资产的 digest）。
+- **strata**：安装 [Niko1221/Strata](https://github.com/Niko1221/Strata) 的 Windows x64 桌面版（0.2.29），直接解包官方 NSIS 安装器，不运行安装程序；保留 `host`、`control`、`harness`、`node` 资源，快捷方式及命令 `strata-desktop` 指向 `strata-desktop.exe`。需要 Microsoft Edge WebView2 Runtime，Node.js 已内置；引擎及模型由应用首次使用时另行下载。用户状态在 `%USERPROFILE%\.strata`，组件及桌面运行数据在 `%LOCALAPPDATA%\Strata`，均不随 Scoop 升级/卸载删除。桌面应用请用 `scoop update strata` 更新，不要使用应用内桌面更新器。清单带 GitHub `checkver` / `autoupdate`，SHA-256 已实算并核对官方 release asset digest。
 - **z-switch vs zcode-switch**：两个名字很像但完全不同的工具，不要混淆。`z-switch`（ZtestAi/z-switch，现称 ZSwitch）切换的是 **Claude Code / Codex / Grok 的 API 供应商**；`zcode-switch`（pjpv/zcode-switch，界面显示 Z·SWITCH）切换的是 **ZCode 客户端的登录账号**，并显示套餐额度、领取活动票面。
 - **flyenv**：NSIS setup.exe 两段解包（先解 setup 得 `$PLUGINSDIR/app-64.7z`，再解出应用本体），快捷方式指向 `FlyEnv.exe`。服务/模块数据目录 `FlyEnv-Data` 持久化在 `persist/flyenv/FlyEnv-Data`，安装时把机器级环境变量 `FLYENV_DATA_ROOT` 指过去（这是 FlyEnv 官方支持的数据目录覆盖方式），数据不随 Scoop 升级/卸载丢失；应用自身设置仍在 `%APPDATA%\FlyEnv`。注意：上游有过"release 资产重传但 latest.yml 未更新"的历史，`latest.yml` 里的 sha512 与当前资产对不上，所以 autoupdate 用 GitHub asset digest（`hash.mode: github`），不用 latest.yml。
 - 其余应用版权归 [羽翼城 Dogfight360](https://www.dogfight360.com/blog/) 所有，本 bucket 仅做 Scoop 打包分发，不改动原始二进制。
