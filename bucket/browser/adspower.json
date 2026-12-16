@@ -1,12 +1,12 @@
 {
-    "version": "8.12.14",
+    "version": "8.11.17",
     "description": "AdsPower Global - 商业指纹浏览器（Google Ads/Gmail 多开最成熟方案之一，双内核 Chromium/Firefox + Local API + AI/MCP；免费版可用）",
     "homepage": "https://www.adspower.com",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://version-v2.adspower.net/software/win64-global/8.12.14/AdsPower-Global-8.12.14-x64.exe",
-            "hash": "b2ee4c6d779be046a0e21c77b11afec157ad71130ffcf4795ee0489c763f22b2"
+            "url": "https://version-v2.adspower.net/software/win64-global/8.11.17/AdsPower-Global-8.11.17-x64.exe",
+            "hash": "0ebfb1c41cdc81a788229e4aa75c4e4d358b5dd23266b3ae4080759b15aca4e8"
         }
     },
     "installer": {
