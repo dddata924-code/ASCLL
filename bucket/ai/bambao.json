@@ -1,0 +1,40 @@
+{
+    "version": "0.52.14",
+    "description": "Your personal AI agent: hand it a task and it sees it through.",
+    "homepage": "https://github.com/Mouseww/Bambao",
+    "license": "AGPL-3.0-only",
+    "notes": [
+        "Bambao's server data is exposed at $dir\\data inside the Scoop install directory and persisted under $persist_dir\\data, so it survives Scoop upgrades.",
+        "The Windows NSIS package is unpacked directly; Scoop manages the application files and shortcuts."
+    ],
+    "url": "https://github.com/Mouseww/Bambao/releases/download/v0.52.14/Bambao_0.52.14_x64-setup.exe",
+    "hash": "b73efff419c6399a9c46f5dc58207b30fa2622250b1d9af8f66265e722ecfe31",
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir\\$fname\" \"$dir\" -Removal",
+            "Remove-Item -LiteralPath (Join-Path $dir '$PLUGINSDIR') -Recurse -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "pre_install": [
+        "if (-not (Test-Path -LiteralPath (Join-Path $persist_dir 'data') -PathType Container)) { New-Item -ItemType Directory -Path (Join-Path $persist_dir 'data') -Force | Out-Null }"
+    ],
+    "persist": "data",
+    "env_set": {
+        "BAMBAO_HOME": "$dir\\data"
+    },
+    "shortcuts": [
+        [
+            "Bambao.exe",
+            "Bambao"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Mouseww/Bambao"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Mouseww/Bambao/releases/download/v$version/Bambao_$version_x64-setup.exe",
+        "hash": {
+            "mode": "github"
+        }
+    }
+}

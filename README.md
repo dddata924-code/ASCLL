@@ -14,7 +14,7 @@ scoop bucket add scoop https://github.com/dddata924-code/ASCLL
 
 | 分类 | 目录 | 内容 |
 |---|---|---|
-| AI 工具 | `bucket/ai/` | alma、magpie-ai、astrbot-desktop、strata |
+| AI 工具 | `bucket/ai/` | alma、bambao、magpie-ai、astrbot-desktop、strata |
 | 游戏工具 | `bucket/game/` | Steam 挂卡、战地6 匹配区域锁定、UsbEAm 游戏下载助手/启动器 |
 | 网络加速 | `bucket/network/` | Steamcommunity 302、UsbEAm Hosts Editor |
 | 工具 | `bucket/tools/` | FlyEnv、UsbEAm Download Manager、z-switch、zcode-switch |
@@ -26,6 +26,7 @@ scoop bucket add scoop https://github.com/dddata924-code/ASCLL
 | 包名 | 版本 | 架构 | 说明 |
 |---|---|---|---|
 | `alma` | 0.4.2950 | x64 | Alma —— herdr 图形界面与 AI 工作台（跟踪 yetone/alma-releases） |
+| `bambao` | 0.52.14 | x64 | Bambao —— 个人 AI Agent 桌面端；通过 Scoop 将服务端数据放在安装目录的 `data` 路径并持久化更新 |
 | `astrbot-desktop` | 4.29.4 | x64 + arm64 | AstrBot 桌面版 —— 本地一键运行的聊天机器人框架，含 ChatUI 与插件生态（跟踪 AstrBotDevs/AstrBot-desktop） |
 | `magpie-ai` | 0.1.3403 | x64 + arm64 | Magpie —— 面向 AI 编码代理的统一模型/供应商/网关管理器（跟踪 yetone/magpie 最新发布） |
 | `strata` | 0.2.29 | x64 | Strata —— 本地 AI 桌面应用，支持本机模型、聊天、编码代理与 OpenAI 兼容 API（跟踪 Niko1221/Strata） |
