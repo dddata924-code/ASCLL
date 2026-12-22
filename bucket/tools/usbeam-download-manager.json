@@ -1,18 +1,18 @@
 {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "description": "UsbEAm Download Manager —— 多线程下载管理器（羽翼城 Dogfight360）",
     "homepage": "https://www.dogfight360.com/blog/19171/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://www.dogfight360.com/Usbeam/UDM/UsbEAm_Download_Manager_1.0.5_AMD64.zip",
-            "hash": "2e9e999e74384f3801355408e40a08a688ef43292e27e916e0d801c9a2797e67",
-            "extract_dir": "UsbEAm_Download_Manager_1.0.5_AMD64"
+            "url": "https://www.dogfight360.com/Usbeam/UDM/UsbEAm_Download_Manager_1.0.6_AMD64.zip",
+            "hash": "6ed347f66563b2c6e583ed5a2e47d842c63b2ccb5c82253ccd822503b24c2e26",
+            "extract_dir": "UsbEAm_Download_Manager_1.0.6_AMD64"
         },
         "arm64": {
-            "url": "https://www.dogfight360.com/Usbeam/UDM/UsbEAm_Download_Manager_1.0.5_ARM64.zip",
-            "hash": "8c3aec2f4c2254db017d98f2c0fbd5950a952186733a9ce91ad04157d95dd506",
-            "extract_dir": "UsbEAm_Download_Manager_1.0.5_ARM64"
+            "url": "https://www.dogfight360.com/Usbeam/UDM/UsbEAm_Download_Manager_1.0.6_ARM64.zip",
+            "hash": "dc6052df5984ac661643dcadbe62d20f09365548014370057987ce6eacc6400c",
+            "extract_dir": "UsbEAm_Download_Manager_1.0.6_ARM64"
         }
     },
     "bin": [
