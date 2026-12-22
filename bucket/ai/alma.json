@@ -1,0 +1,47 @@
+{
+    "version": "0.4.2950",
+    "description": "A powerful harness of its own, and the best herdr GUI.",
+    "homepage": "https://alma.now",
+    "license": "Proprietary",
+    "notes": [
+        "Alma data is kept in Scoop's persist directory across version updates.",
+        "Use Scoop to update Alma instead of the application's built-in updater."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.2950/alma-0.4.2950-win-x64.exe#/dl.7z",
+            "hash": "sha512:3e8301b2f29bc99dedfe1bc20ea22a0ca9b43e4d105dfdbb04136c24e42e15861ecedbadeab2d4a2fc72a57bb4d0e760b0a6fccc7599c7189100fdbe1fed3eaf"
+        }
+    },
+    "bin": "Alma.exe",
+    "shortcuts": [
+        [
+            "Alma.exe",
+            "Alma"
+        ]
+    ],
+    "persist": [
+        "data",
+        "plugins",
+        "ui-prefs.json"
+    ],
+    "env_set": {
+        "ALMA_DATA_DIR": "$persist_dir\\data",
+        "ALMA_PLUGINS_DIR": "$persist_dir\\plugins",
+        "ALMA_NATIVE_PREFS": "$persist_dir\\ui-prefs.json"
+    },
+    "checkver": {
+        "github": "https://github.com/yetone/alma-releases"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/yetone/alma-releases/releases/download/v$version/alma-$version-win-x64.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/latest.yml",
+            "regex": "(?s)$basename.*?sha512: $base64"
+        }
+    }
+}
