@@ -1,5 +1,5 @@
 {
-    "version": "0.52.19",
+    "version": "0.52.20",
     "description": "Your personal AI agent: hand it a task and it sees it through.",
     "homepage": "https://github.com/Mouseww/Bambao",
     "license": "AGPL-3.0-only",
@@ -7,8 +7,8 @@
         "Bambao's server data is exposed at $dir\\data inside the Scoop install directory and persisted under $persist_dir\\data, so it survives Scoop upgrades.",
         "The Windows NSIS package is unpacked directly; Scoop manages the application files and shortcuts."
     ],
-    "url": "https://github.com/Mouseww/Bambao/releases/download/v0.52.19/Bambao_0.52.19_x64-setup.exe",
-    "hash": "52a0a744e526f55a5270b1e046b70acb1c6172818cd0e368059195516933b6ec",
+    "url": "https://github.com/Mouseww/Bambao/releases/download/v0.52.20/Bambao_0.52.20_x64-setup.exe",
+    "hash": "96b5c9de33aa535827950e3baac4019e6277789b7a08a47129557a57c79580d9",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\$fname\" \"$dir\" -Removal",
