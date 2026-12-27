@@ -1,12 +1,12 @@
 {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "description": "GeekEZ Browser - Electron GUI 指纹浏览器（多环境隔离 + 内置 Xray-core VMess/VLESS/Trojan/SS 代理；PolyForm 非商业许可）",
     "homepage": "https://github.com/EchoHS/GeekezBrowser",
     "license": "PolyForm-Noncommercial-1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EchoHS/GeekezBrowser/releases/download/v1.8.2/GeekEZ.Browser-1.8.2-x64.exe",
-            "hash": "749a39906fe224c200e36ccb0dcc84992ca66c53e0addbdb011a7cb4624c8831"
+            "url": "https://github.com/EchoHS/GeekezBrowser/releases/download/v1.8.3/GeekEZ.Browser-1.8.3-x64.exe",
+            "hash": "e9a7609be1322d467d47d21ff2f2f03e445c65abb9d1facc40da0eb0e0c74c7a"
         }
     },
     "installer": {
