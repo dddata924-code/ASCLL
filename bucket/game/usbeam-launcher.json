@@ -1,10 +1,10 @@
 {
-    "version": "1.0.14",
+    "version": "1.0.16",
     "description": "UsbEAm Launcher —— 多平台游戏启动器/加速配置工具（羽翼城 Dogfight360）",
     "homepage": "https://www.dogfight360.com/blog/19265/",
     "license": "Freeware",
-    "url": "https://www.dogfight360.com/Usbeam/UL/UsbEAm_Launcher_1.0.14.zip",
-    "hash": "ded9d051916239ea6c1b11548f9680c3863313c67b4f5f0a41f178ec5557970d",
+    "url": "https://www.dogfight360.com/Usbeam/UL/UsbEAm_Launcher_1.0.16.zip",
+    "hash": "74fb7a271a54c38651295a200dff323309c5693deb5d9f6fdce884d9469a7e04",
     "extract_dir": "UsbEAm_Launcher",
     "bin": [
         [
