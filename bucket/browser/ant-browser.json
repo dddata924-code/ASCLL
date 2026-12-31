@@ -1,12 +1,12 @@
 {
-    "version": "1.9.18",
+    "version": "1.9.20",
     "description": "Ant Browser - Wails GUI 指纹浏览器（一账号一实例一代理，内置 xray/sing-box/mihomo 代理路由；PolyForm 非商业许可，商用需授权）",
     "homepage": "https://github.com/black-ant/Ant-Browser",
     "license": "PolyForm-Noncommercial-1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/black-ant/Ant-Browser/releases/download/v1.9.18/AntBrowser-Setup-1.9.18.exe",
-            "hash": "d627529a862fdd0aca218dc9028a85ae346335945094a6367af4c689c8bf7059"
+            "url": "https://github.com/black-ant/Ant-Browser/releases/download/v1.9.20/AntBrowser-Setup-1.9.20.exe",
+            "hash": "6de93509ff4f5140e975c5ef1139525ebc5bd7e7ed9711b4651de421282333d5"
         }
     },
     "installer": {
